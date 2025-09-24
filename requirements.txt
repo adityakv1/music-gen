@@ -1,0 +1,9 @@
+sounddevice
+scipy
+soundfile
+librosa
+transformers
+torch
+torchaudio
+numpy
+accelerate
